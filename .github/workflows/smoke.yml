@@ -1,0 +1,53 @@
+name: scx crates.io smoketest
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *"
+
+jobs:
+  cargo-install:
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        crate:
+          - scx_beerland
+          - scx_bpfland
+          - scx_cake
+          - scx_chaos
+          - scx_cosmos
+          - scx_flash
+          - scx_flow
+          - scx_lavd
+          - scx_layered
+          - scx_loader
+          - scx_p2dq
+          - scx_pandemonium
+          - scx_rustland
+          - scx_rusty
+          - scx_tickless
+          - scxctl
+          - scxtop
+
+    steps:
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            clang \
+            llvm \
+            libelf-dev \
+            libbpf-dev \
+            pkg-config \
+            libseccomp-dev \
+            build-essential
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: cargo install smoketest
+        run: |
+          cargo install ${{ matrix.crate }} --locked
