@@ -21,6 +21,7 @@ jobs:
           - scx_cosmos
           - scx_flash
           - scx_flow
+          - scx_forge
           - scx_lavd
           - scx_layered
           - scx_loader
@@ -31,6 +32,8 @@ jobs:
           - scx_tickless
           - scxctl
           - scxtop
+          - scx_forge_agent
+          - scx_characterize
 
     steps:
       - name: Install dependencies
