@@ -31,6 +31,7 @@ jobs:
           - scx_rusty
           - scx_tickless
           - scxctl
+          - scxtui
           - scxtop
           - scx_forge_agent
           - scx_characterize
