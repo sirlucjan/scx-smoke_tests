@@ -46,9 +46,11 @@ Currently tested crates include:
 * scx_cosmos
 * scx_flash
 * scx_flow
+* scx_forge
 * scx_lavd
 * scx_layered
 * scx_loader
+* scx_mlfq
 * scx_p2dq
 * scx_pandemonium
 * scx_rustland
@@ -56,6 +58,9 @@ Currently tested crates include:
 * scx_tickless
 * scxctl
 * scxtop
+* scxtui
+* scx_forge_agent
+* scx_characterize
 
 ## Workflow schedule
 
