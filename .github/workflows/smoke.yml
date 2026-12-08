@@ -16,7 +16,9 @@ jobs:
         crate:
           - scx_bpfland
           - scx_cake
+          - scx_catalog
           - scx_chaos
+          - scx_characterize
           - scx_cosmos
           - scx_flow
           - scx_lavd
@@ -27,10 +29,8 @@ jobs:
           - scx_pandemonium
           - scx_rusty
           - scxcli
-          - scxtui
           - scxtop
-          - scx_catalog
-          - scx_characterize
+          - scxtui
 
     steps:
       - name: Install dependencies
