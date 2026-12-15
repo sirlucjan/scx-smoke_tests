@@ -39,28 +39,22 @@ This simulates a real user environment much more accurately than a normal worksp
 
 Currently tested crates include:
 
-* scx_beerland
 * scx_bpfland
 * scx_cake
 * scx_chaos
+* scx_characterize
 * scx_cosmos
-* scx_flash
 * scx_flow
-* scx_forge
 * scx_lavd
 * scx_layered
-* scx_loader
 * scx_mlfq
 * scx_p2dq
+* scx_panda
 * scx_pandemonium
-* scx_rustland
 * scx_rusty
-* scx_tickless
-* scxctl
+* scxcli
 * scxtop
 * scxtui
-* scx_forge_agent
-* scx_characterize
 
 ## Workflow schedule
 
